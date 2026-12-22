@@ -1,0 +1,6 @@
+{
+  "name": "LC Learning",
+  "description": "Play Store-style A1–C2 English puzzle battle game with island adventure map, coins, power-ups, voice duels, and slapstick rival stunts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
